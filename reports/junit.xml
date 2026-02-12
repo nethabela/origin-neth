@@ -1,0 +1,6 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="21.121299">
+<testsuite name="originPricing.spec.js" timestamp="2026-02-12T07:27:49.025Z" hostname="chromium" tests="1" failures="0" skipped="0" time="17.842" errors="0">
+<testcase name="Origin Energy pricing referral flow › Verify user can search address, filter plans, and verify referral handoff" classname="originPricing.spec.js" time="17.842">
+</testcase>
+</testsuite>
+</testsuites>
